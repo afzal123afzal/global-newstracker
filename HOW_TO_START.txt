@@ -1,0 +1,76 @@
+# HOW TO START - Global News Topic Tracker (Linux)
+
+## Step-by-Step Instructions:
+
+### 1. Activate Virtual Environment (REQUIRED each time you open a new terminal)
+```bash
+cd /home/seq_afzal/Documents/LLm_Project/Month_2/Global_news
+source venv/bin/activate
+```
+
+You should see `(venv)` at the start of your command prompt when activated.
+
+### 2. Start the Application
+
+**Option A: Track Trending Topics** (Recommended first step)
+```bash
+python3 main.py track
+```
+
+**Option B: Track + Generate AI Summaries**
+```bash
+python3 main.py summarize
+```
+
+**Option C: Full Report** (Track + Summarize + Generate Report)
+```bash
+python3 main.py report
+```
+
+**Option D: Continuous Monitoring**
+```bash
+python3 main.py monitor
+```
+
+**Option E: Check Setup**
+```bash
+python3 main.py setup
+```
+
+## Quick Reference:
+
+| Command | What it does |
+|---------|-------------|
+| `python3 main.py track` | Fetch and display trending topics |
+| `python3 main.py summarize` | Fetch topics + generate AI summaries |
+| `python3 main.py report` | Full analysis with comprehensive report |
+| `python3 main.py monitor` | Continuous monitoring (every 5 min) |
+| `python3 main.py setup` | Verify configuration |
+
+## Important Notes:
+
+1. **Always activate the virtual environment first**: `source venv/bin/activate`
+2. **Your Groq API key is already configured** ✅
+3. **Results are saved** to the `outputs/` directory automatically
+4. **Press Ctrl+C** to stop any running process
+
+## Example Workflow:
+
+```bash
+# 1. Open terminal and navigate to project
+cd /home/seq_afzal/Documents/LLm_Project/Month_2/Global_news
+
+# 2. Activate virtual environment
+source venv/bin/activate
+
+# 3. Run the application
+python3 main.py track
+```
+
+That's it! The application will fetch trending topics from Google News and display them beautifully in your terminal!
+
+
+
+
+
+

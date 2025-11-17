@@ -1,0 +1,8 @@
+# Global News Topic Tracker Configuration
+# Just add your Groq API key - the model is configured in config.py
+
+GROQ_API_KEY=your_groq_api_key_here
+
+# Optional: You can modify the model in config.py
+# Default model: llama-3.1-8b-instant
+# Other options: llama3-8b-8192, mixtral-8x7b-32768
